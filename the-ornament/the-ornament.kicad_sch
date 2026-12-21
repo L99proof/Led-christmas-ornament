@@ -2569,7 +2569,7 @@
 		(uuid "9cce9a54-b86b-41ae-8e3c-7bfa5044ffe3")
 	)
 	(label "p5"
-		(at 219.4942 71.12 0)
+		(at 219.71 71.12 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2732,7 +2732,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 			(at 225.552 120.65 90)
 			(hide yes)
 			(show_name no)
@@ -2812,7 +2812,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 223.52 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -2981,7 +2981,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 223.52 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -3072,7 +3072,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 223.52 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -3243,7 +3243,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 			(at 109.982 85.09 90)
 			(hide yes)
 			(show_name no)
@@ -3370,6 +3370,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5V")
+		(at 60.96 72.39 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5e1d3381-e1c3-4e48-891f-ed1180a98216")
+		(property "Reference" "#PWR011"
+			(at 64.77 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 57.15 72.3899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 60.96 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 60.96 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6dbe66fc-ee20-4e6c-8f50-833fdb5c4905")
+		)
+		(instances
+			(project "the-ornament"
+				(path "/f1c6b081-6fba-4b89-8c7a-36a75ad450a8"
+					(reference "#PWR011")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:LED")
 		(at 223.52 111.76 180)
 		(unit 1)
@@ -3401,7 +3480,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 223.52 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -3494,7 +3573,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Disc_D7.5mm_W2.5mm_P5.00mm"
 			(at 134.3152 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -3576,7 +3655,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_1.00mm:PinHeader_1x02_P1.00mm_Vertical_SMD_Pin1Left"
 			(at 66.04 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -3656,7 +3735,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 223.52 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -3903,7 +3982,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 223.52 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -3994,7 +4073,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 223.52 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -4164,7 +4243,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 223.52 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -4255,7 +4334,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 223.52 20.32 0)
 			(hide yes)
 			(show_name no)
@@ -4348,7 +4427,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-40_W15.24mm"
+		(property "Footprint" "footptints2:N16"
 			(at 182.88 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -4704,7 +4783,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 223.52 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -4797,7 +4876,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Array_SIP4"
+		(property "Footprint" "Potentiometer_THT:Potentiometer_Vishay_T93YA_Vertical"
 			(at 116.84 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -5011,7 +5090,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
 			(at 115.57 101.2952 0)
 			(hide yes)
 			(show_name no)
@@ -5054,6 +5133,85 @@
 			(project "the-ornament"
 				(path "/f1c6b081-6fba-4b89-8c7a-36a75ad450a8"
 					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 60.96 74.93 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fb9cba1a-9aa9-4c97-8645-d5d171b4b233")
+		(property "Reference" "#PWR010"
+			(at 54.61 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 57.15 74.9299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 60.96 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 60.96 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fe65be8b-a129-407a-9228-64480d2cd2a9")
+		)
+		(instances
+			(project "the-ornament"
+				(path "/f1c6b081-6fba-4b89-8c7a-36a75ad450a8"
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
